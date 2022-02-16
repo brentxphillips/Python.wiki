@@ -1,5 +1,10 @@
 Single line comment
-# comment
+`# comment`
 
 Multi-line comment
 ''' OR """ Between text/code blocks
+`
+"""
+comment
+"""
+`
