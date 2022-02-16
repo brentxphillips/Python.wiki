@@ -1,0 +1,1 @@
+Resources: https://www.tutorialspoint.com/generating-random-number-list-in-python
