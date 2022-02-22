@@ -1,7 +1,7 @@
-+ Add
-- Subtract
-* Multiplication
-/ Division
-% Modulus
-** Exponentiation
-// Floor division
+(+) Add
+(-) Subtract
+(*) Multiplication
+(/) Division
+(%) Modulus
+(**) Exponentiation
+(//) Floor division
